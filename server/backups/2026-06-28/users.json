@@ -1,0 +1,89 @@
+[
+  {
+    "_id": "6a33bd877773c0559579cb41",
+    "name": "tanu",
+    "email": "tanmayghule18@gmail.com",
+    "password": "$2a$12$arY8.0iINpkIvE./yz0yMu2kmRnPgG28Xm2DbIWRLqS.EP6W167XO",
+    "isEmailVerified": false,
+    "emailVerifyOtp": "651931",
+    "emailVerifyOtpExpiry": "2026-06-18T09:56:47.831Z",
+    "isVerified": true,
+    "role": "user",
+    "isActive": true,
+    "refreshTokens": [],
+    "createdAt": "2026-06-18T09:42:31.747Z",
+    "updatedAt": "2026-06-18T09:58:49.386Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a33beed7773c0559579cb4b",
+    "name": "tanu",
+    "email": "ghuletanmay97@gmail.com",
+    "password": "$2a$12$yY7iX6Y5KYyg5l/41QVJaeCB7lsAlb19uLtzi7uoo.UdLB5B.mAfC",
+    "isEmailVerified": true,
+    "isVerified": true,
+    "role": "user",
+    "isActive": true,
+    "refreshTokens": [],
+    "createdAt": "2026-06-18T09:48:29.245Z",
+    "updatedAt": "2026-06-19T06:02:01.667Z",
+    "__v": 2,
+    "lastLogin": "2026-06-19T05:59:49.602Z"
+  },
+  {
+    "_id": "6a33c0307773c0559579cb8b",
+    "name": "Shreya",
+    "email": "aniketdeo007@gmail.com",
+    "password": "$2a$12$ZuYlaxLproZ35Wi9ienP0Oir5jReHwtfYHdsXUYAqLN1gE49XgYXe",
+    "isEmailVerified": true,
+    "isVerified": true,
+    "role": "sub_admin",
+    "department": "6a2d5236f8bab17bb7f5c744",
+    "isActive": true,
+    "refreshTokens": [],
+    "createdAt": "2026-06-18T09:53:52.454Z",
+    "updatedAt": "2026-06-27T16:38:55.102Z",
+    "__v": 4,
+    "lastLogin": "2026-06-27T16:38:37.592Z"
+  },
+  {
+    "_id": "6a40ff54e022d1ecdae36f5b",
+    "name": "Shubham Somwanshi",
+    "email": "shubhamsomwanshi11@gmail.com",
+    "password": "$2a$12$3m4IBOj/K3Om5rbhQyHkKeRzbgiMLUL3I9IDptdUeJw4YHxozBaCu",
+    "isEmailVerified": true,
+    "isVerified": true,
+    "role": "master_admin",
+    "isActive": true,
+    "refreshTokens": [
+      {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwZmY1NGUwMjJkMWVjZGFlMzZmNWIiLCJpYXQiOjE3ODI2NDQ3MjgsImV4cCI6MTc4MzI0OTUyOH0.WyYBRJj1O1ZZarsZt5DADj5qn9AAdN-FDh8XkCEM9Qc",
+        "_id": "6a40fff8e022d1ecdae36f61",
+        "createdAt": "2026-06-28T11:05:28.217Z"
+      },
+      {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwZmY1NGUwMjJkMWVjZGFlMzZmNWIiLCJpYXQiOjE3ODI2NDU5MTksImV4cCI6MTc4MzI1MDcxOX0.iHxK1RqRSsABubuDqWhMIQmdA_NssPdZ79BwMft6bFE",
+        "_id": "6a41049f7cd20db1a252af04",
+        "createdAt": "2026-06-28T11:25:19.585Z"
+      }
+    ],
+    "createdAt": "2026-06-28T11:02:44.719Z",
+    "updatedAt": "2026-06-28T11:25:19.603Z",
+    "__v": 2,
+    "lastLogin": "2026-06-28T11:25:19.602Z"
+  },
+  {
+    "_id": "6a4104797cd20db1a252aefe",
+    "name": "Shubham Somwanshi",
+    "email": "shubhamsomwanshi2003@gmail.com",
+    "password": "$2a$12$zN6sRAtvv2.neGTpWEyJz.3fGCn1kpd1c0hX.XKHvXy3kiMpmbOfC",
+    "isEmailVerified": true,
+    "isVerified": true,
+    "role": "user",
+    "isActive": true,
+    "refreshTokens": [],
+    "createdAt": "2026-06-28T11:24:41.638Z",
+    "updatedAt": "2026-06-28T11:25:23.040Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "_id": "6a22c64a91dbabfd709fbd48",
+    "name": "Accounts Department",
+    "description": "Handles fees and financial matters.",
+    "categories": [
+      "Fee Payment Issue",
+      "Refund Request",
+      "Scholarship Issue",
+      "Receipt Generation",
+      "Financial Record Correction",
+      "Payment Gateway Issue",
+      "Fine Related Issue"
+    ],
+    "isActive": true,
+    "createdBy": "6a096c447ae4f12d40d65904",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 0,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 0,
+      "avgResolutionTime": 0
+    },
+    "createdAt": "2026-06-05T12:51:22.378Z",
+    "updatedAt": "2026-06-05T12:51:22.378Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a22c69791dbabfd709fbd51",
+    "name": "Information Technology (IT) Department",
+    "description": "Handles software, hardware, and network-related issues.",
+    "categories": [
+      "Software Issue",
+      "Hardware Issue",
+      "Network Problem",
+      "Internet Connectivity",
+      "Lab System Issue"
+    ],
+    "isActive": true,
+    "createdBy": "6a096c447ae4f12d40d65904",
+    "subAdmins": [
+      "6a33bbb753709d4597f2ab09"
+    ],
+    "stats": {
+      "totalComplaints": 2,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.0362933912037037
+    },
+    "createdAt": "2026-06-05T12:52:39.532Z",
+    "updatedAt": "2026-06-19T05:56:59.062Z",
+    "__v": 1
+  },
+  {
+    "_id": "6a22c6f691dbabfd709fbd5a",
+    "name": "Computer Engineering Department",
+    "description": "Handles computer labs, project resources, and department facilities.",
+    "categories": [
+      "Computer Lab Issue",
+      "Software Installation",
+      "Project Equipment",
+      "Internet Access",
+      "Smart Board Issue"
+    ],
+    "isActive": true,
+    "createdBy": "6a096c447ae4f12d40d65904",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 1,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.006788611111111111
+    },
+    "createdAt": "2026-06-05T12:54:14.613Z",
+    "updatedAt": "2026-06-18T15:31:10.879Z",
+    "__v": 2
+  },
+  {
+    "_id": "6a2d5236f8bab17bb7f5c744",
+    "name": "Electrical Department",
+    "description": "Handles electrical maintenance and power-related complaints.",
+    "categories": [
+      "Power Failure",
+      "Faulty Switch",
+      "Fan Not Working",
+      "Light Not Working",
+      "Wiring Issue",
+      "Generator Problem",
+      "Electrical Safety"
+    ],
+    "isActive": true,
+    "createdBy": "6a2297d391dbabfd709fbcf7",
+    "subAdmins": [
+      "6a33c0307773c0559579cb8b"
+    ],
+    "stats": {
+      "totalComplaints": 2,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.007055520833333333
+    },
+    "createdAt": "2026-06-13T12:51:02.806Z",
+    "updatedAt": "2026-06-19T05:56:58.745Z",
+    "__v": 1
+  },
+  {
+    "_id": "6a2d5299f8bab17bb7f5c74b",
+    "name": "Civil Engineering Department",
+    "description": "Handles infrastructure and civil maintenance issues.",
+    "categories": [
+      "Building Damage",
+      "Classroom Maintenance",
+      "Road Repair",
+      "Drainage Issue",
+      "Washroom Maintenance",
+      "Furniture Damage",
+      "Construction Safety"
+    ],
+    "isActive": true,
+    "createdBy": "6a2297d391dbabfd709fbcf7",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 1,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.005949178240740741
+    },
+    "createdAt": "2026-06-13T12:52:41.651Z",
+    "updatedAt": "2026-06-18T10:14:09.366Z",
+    "__v": 2
+  },
+  {
+    "_id": "6a2d52e0f8bab17bb7f5c755",
+    "name": "Mechanical Engineering Department",
+    "description": "Handles mechanical laboratory and equipment issues.",
+    "categories": [
+      "Machine Breakdown",
+      "Workshop Equipment",
+      "Tool Availability",
+      "Laboratory Maintenance",
+      "Equipment Calibration"
+    ],
+    "isActive": true,
+    "createdBy": "6a2297d391dbabfd709fbcf7",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 1,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.004481736111111111
+    },
+    "createdAt": "2026-06-13T12:53:52.251Z",
+    "updatedAt": "2026-06-18T10:14:09.206Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a2d5353f8bab17bb7f5c75c",
+    "name": "Library Department",
+    "description": "Handles library services and resources.",
+    "categories": [
+      "Book Availability",
+      "Book Damage",
+      "Digital Library Access",
+      "Membership Issue",
+      "Fine Related Issue",
+      "Reading Room Issue",
+      "Library Staff Complaint",
+      "System Access Problem"
+    ],
+    "isActive": true,
+    "createdBy": "6a2297d391dbabfd709fbcf7",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 2,
+      "pendingComplaints": 1,
+      "resolvedComplaints": 1,
+      "avgResolutionTime": 0.003500740740740741
+    },
+    "createdAt": "2026-06-13T12:55:47.266Z",
+    "updatedAt": "2026-06-19T06:02:55.555Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a2d53a0f8bab17bb7f5c763",
+    "name": "Hostel Department",
+    "description": "Handles hostel accommodation complaints.",
+    "categories": [
+      "Room Maintenance",
+      "Water Supply",
+      "Electricity Issue",
+      "Mess Complaint",
+      "Cleanliness",
+      "Internet Issue",
+      "Security Issue"
+    ],
+    "isActive": true,
+    "createdBy": "6a2297d391dbabfd709fbcf7",
+    "subAdmins": [],
+    "stats": {
+      "totalComplaints": 0,
+      "pendingComplaints": 0,
+      "resolvedComplaints": 0,
+      "avgResolutionTime": 0
+    },
+    "createdAt": "2026-06-13T12:57:04.549Z",
+    "updatedAt": "2026-06-13T12:57:04.549Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,346 @@
+[
+  {
+    "_id": "6a33b87f53709d4597f2aa2f",
+    "title": "Internet Not Working in Computer Lab",
+    "description": "The internet connection in Computer Lab 3 has not been working since yesterday. Students are unable to access online resources and complete practical assignments. Please resolve the issue as soon as possible.",
+    "department": "6a22c69791dbabfd709fbd51",
+    "category": "Internet Connectivity",
+    "urgency": "medium",
+    "status": "resolved",
+    "isAnonymous": false,
+    "userId": "6a2297d391dbabfd709fbcf7",
+    "userName": "Vaishanavi Ghodechor",
+    "userEmail": "vaishnavighodechor51@gmail.com",
+    "priority": 5,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T09:21:03.787Z",
+        "_id": "6a33b87f53709d4597f2aa31"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T09:39:27.611Z",
+        "updatedBy": "6a33bbb753709d4597f2ab09",
+        "_id": "6a33bccf7773c0559579cafc"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:19.534Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4bfc68663688227cbb4"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T09:21:03.785Z",
+    "updatedAt": "2026-06-18T10:13:19.535Z",
+    "__v": 2,
+    "resolvedAt": "2026-06-18T10:13:19.534Z"
+  },
+  {
+    "_id": "6a33c2627773c0559579ccb4",
+    "title": "Classroom Lights Not Working",
+    "description": "Three tube lights in Classroom C-204 are not functioning properly. Students are facing difficulty during lectures, especially in cloudy weather.",
+    "department": "6a2d5236f8bab17bb7f5c744",
+    "category": "Light Not Working",
+    "urgency": "medium",
+    "status": "resolved",
+    "isAnonymous": true,
+    "userId": "6a2297d391dbabfd709fbcf7",
+    "userName": "Anonymous User",
+    "userEmail": "anonymous@system.local",
+    "priority": 5,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T10:03:14.537Z",
+        "_id": "6a33c2627773c0559579ccb6"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T10:09:27.005Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c3d77773c0559579ce0d"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:24.134Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4c4c68663688227cbd9"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T10:03:14.537Z",
+    "updatedAt": "2026-06-18T10:13:24.136Z",
+    "__v": 2,
+    "resolvedAt": "2026-06-18T10:13:24.134Z"
+  },
+  {
+    "_id": "6a33c2877773c0559579ccbe",
+    "title": "Software Installation Required",
+    "description": "The latest version of Visual Studio Code is required on systems in Computer Lab 2 for practical sessions. Students are unable to perform assignments due to outdated software.",
+    "department": "6a22c6f691dbabfd709fbd5a",
+    "category": "Software Installation",
+    "urgency": "high",
+    "status": "resolved",
+    "isAnonymous": false,
+    "userId": "6a2297d391dbabfd709fbcf7",
+    "userName": "Vaishanavi Ghodechor",
+    "userEmail": "vaishnavighodechor51@gmail.com",
+    "priority": 7,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T10:03:51.707Z",
+        "_id": "6a33c2877773c0559579ccc0"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T10:09:12.763Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c3c87773c0559579cdd0"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:38.243Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4d2c68663688227cc2e"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T10:03:51.707Z",
+    "updatedAt": "2026-06-18T10:13:38.244Z",
+    "__v": 2,
+    "assignedTo": "6a33c0307773c0559579cb8b",
+    "resolvedAt": "2026-06-18T10:13:38.243Z"
+  },
+  {
+    "_id": "6a33c2c97773c0559579ccee",
+    "title": "Water Leakage Near Staircase",
+    "description": "There is continuous water leakage near the Civil Department staircase. The floor remains wet and poses a safety risk to students and staff.",
+    "department": "6a2d5299f8bab17bb7f5c74b",
+    "category": "Building Damage",
+    "urgency": "medium",
+    "status": "resolved",
+    "isAnonymous": false,
+    "userId": "6a2296fb91dbabfd709fbcb8",
+    "userName": "Tanmay ghule",
+    "userEmail": "tanmayghule1564@gmail.com",
+    "priority": 6,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T10:04:57.790Z",
+        "_id": "6a33c2c97773c0559579ccf0"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T10:09:20.717Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c3d07773c0559579cdee"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:31.799Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4cbc68663688227cc07"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T10:04:57.790Z",
+    "updatedAt": "2026-06-18T10:13:31.800Z",
+    "__v": 2,
+    "resolvedAt": "2026-06-18T10:13:31.799Z"
+  },
+  {
+    "_id": "6a33c3377773c0559579ccf8",
+    "title": "Workshop Machine Not Operational",
+    "description": "One of the lathe machines in the Mechanical Workshop is not starting. Students are unable to perform practical experiments.",
+    "department": "6a2d52e0f8bab17bb7f5c755",
+    "category": "Workshop Equipment",
+    "urgency": "high",
+    "status": "resolved",
+    "isAnonymous": false,
+    "userId": "6a2296fb91dbabfd709fbcb8",
+    "userName": "Tanmay ghule",
+    "userEmail": "tanmayghule1564@gmail.com",
+    "priority": 7,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T10:06:47.183Z",
+        "_id": "6a33c3377773c0559579ccfa"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T10:09:05.774Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c3c17773c0559579cdb3"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:14.405Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4bac68663688227cb90"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T10:06:47.183Z",
+    "updatedAt": "2026-06-18T10:13:14.406Z",
+    "__v": 2,
+    "resolvedAt": "2026-06-18T10:13:14.405Z"
+  },
+  {
+    "_id": "6a33c3847773c0559579cd02",
+    "title": "Book Availability Issue",
+    "description": "Multiple copies of \"Database Management Systems\" are unavailable in the library. Students require the book for semester examinations.",
+    "department": "6a2d5353f8bab17bb7f5c75c",
+    "category": "Book Availability",
+    "urgency": "medium",
+    "status": "resolved",
+    "isAnonymous": true,
+    "userId": "6a2296fb91dbabfd709fbcb8",
+    "userName": "Anonymous User",
+    "userEmail": "anonymous@system.local",
+    "priority": 6,
+    "tags": [],
+    "escalationEmailSentAt": null,
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T10:08:04.298Z",
+        "_id": "6a33c3847773c0559579cd04"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-18T10:08:49.559Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c3b17773c0559579cd90"
+      },
+      {
+        "status": "resolved",
+        "timestamp": "2026-06-18T10:13:06.760Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a33c4b2c68663688227cb6d"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T10:08:04.298Z",
+    "updatedAt": "2026-06-18T10:13:06.767Z",
+    "__v": 2,
+    "resolvedAt": "2026-06-18T10:13:06.762Z"
+  },
+  {
+    "_id": "6a340ec025507a62a5d2fc95",
+    "title": "Printer Not Printing Documents",
+    "description": "The printer located in the Computer Department office is showing an error and is unable to print documents. This is causing delays in administrative work.",
+    "department": "6a22c69791dbabfd709fbd51",
+    "category": "Hardware Issue",
+    "urgency": "high",
+    "status": "processing",
+    "isAnonymous": true,
+    "userId": "6a2296fb91dbabfd709fbcb8",
+    "userName": "Anonymous User",
+    "userEmail": "anonymous@system.local",
+    "priority": 8,
+    "tags": [],
+    "escalationEmailSentAt": "2026-06-27T16:30:58.170Z",
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T15:29:04.588Z",
+        "_id": "6a340ec025507a62a5d2fc97"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-19T05:56:11.830Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a34d9fb6c9de55af1adf25b"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T15:29:04.587Z",
+    "updatedAt": "2026-06-27T16:30:58.173Z",
+    "__v": 1,
+    "assignedTo": "6a33bbb753709d4597f2ab09"
+  },
+  {
+    "_id": "6a340efd25507a62a5d2fcd2",
+    "title": "Ceiling Fan Malfunction",
+    "description": "The ceiling fan in Classroom E-101 is making unusual noise and rotating very slowly. Immediate maintenance is required.",
+    "department": "6a2d5236f8bab17bb7f5c744",
+    "category": "Fan Not Working",
+    "urgency": "low",
+    "status": "processing",
+    "isAnonymous": false,
+    "userId": "6a2297d391dbabfd709fbcf7",
+    "userName": "Vaishanavi Ghodechor",
+    "userEmail": "vaishnavighodechor51@gmail.com",
+    "priority": 1,
+    "tags": [],
+    "escalationEmailSentAt": "2026-06-27T16:30:58.170Z",
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-18T15:30:05.653Z",
+        "_id": "6a340efd25507a62a5d2fcd4"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2026-06-19T05:56:04.013Z",
+        "updatedBy": "6a243429ac8fdb8003f6d233",
+        "_id": "6a34d9f46c9de55af1adf22f"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-18T15:30:05.653Z",
+    "updatedAt": "2026-06-27T16:30:58.173Z",
+    "__v": 1
+  },
+  {
+    "_id": "6a34db566c9de55af1adf342",
+    "title": "Digital Library Login Failure",
+    "description": "Unable to access digital resources portal.",
+    "department": "6a2d5353f8bab17bb7f5c75c",
+    "category": "Digital Library Access",
+    "urgency": "high",
+    "status": "pending",
+    "isAnonymous": true,
+    "userId": "6a33beed7773c0559579cb4b",
+    "userName": "Anonymous User",
+    "userEmail": "anonymous@system.local",
+    "priority": 9,
+    "tags": [],
+    "escalationEmailSentAt": "2026-06-27T16:30:58.170Z",
+    "attachments": [],
+    "statusHistory": [
+      {
+        "status": "pending",
+        "timestamp": "2026-06-19T06:01:58.535Z",
+        "_id": "6a34db566c9de55af1adf344"
+      }
+    ],
+    "internalNotes": [],
+    "createdAt": "2026-06-19T06:01:58.534Z",
+    "updatedAt": "2026-06-27T16:30:58.173Z",
+    "__v": 0
+  }
+]

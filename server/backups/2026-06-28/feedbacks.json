@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "6a34dbd15dc13c297c3a2668",
+    "complaint": "6a33c3847773c0559579cd02",
+    "department": "6a2d5353f8bab17bb7f5c75c",
+    "user": "6a2296fb91dbabfd709fbcb8",
+    "rating": 4,
+    "note": "thank you",
+    "sentiment": {
+      "score": 2,
+      "category": "Positive",
+      "confidence": 1
+    },
+    "isVisible": true,
+    "createdAt": "2026-06-19T06:04:01.131Z",
+    "updatedAt": "2026-06-19T06:04:01.132Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34dbe85dc13c297c3a2685",
+    "complaint": "6a33c3377773c0559579ccf8",
+    "department": "6a2d52e0f8bab17bb7f5c755",
+    "user": "6a2296fb91dbabfd709fbcb8",
+    "rating": 4,
+    "note": "Appreciate for fast work",
+    "sentiment": {
+      "score": 2,
+      "category": "Positive",
+      "confidence": 1
+    },
+    "isVisible": true,
+    "createdAt": "2026-06-19T06:04:24.617Z",
+    "updatedAt": "2026-06-19T06:04:24.618Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34dc115dc13c297c3a26a2",
+    "complaint": "6a33c2c97773c0559579ccee",
+    "department": "6a2d5299f8bab17bb7f5c74b",
+    "user": "6a2296fb91dbabfd709fbcb8",
+    "rating": 1,
+    "note": "still the problem is not fully solved the water is again comming",
+    "sentiment": {
+      "score": -1.5,
+      "category": "Negative",
+      "confidence": 1
+    },
+    "isVisible": true,
+    "createdAt": "2026-06-19T06:05:05.753Z",
+    "updatedAt": "2026-06-19T06:05:05.754Z",
+    "__v": 0
+  }
+]
